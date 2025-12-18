@@ -1,0 +1,14 @@
+# Global DNS & Content Delivery Networks (CDNs)
+8.8.8.8
+8.8.4.4
+1.1.1.1
+
+# Popular Websites (Should be UP)
+google.com
+github.com
+cloudflare.com
+
+# Possible Downtime or Blocked (Testing DOWN status)
+10.255.255.1
+192.168.100.50
+nonexistent.server.test

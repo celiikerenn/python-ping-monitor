@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  ping-monitor:
+    build: .
+    image: my-ping-monitor:latest
+    volumes:
+      - .:/app
+    restart: always
