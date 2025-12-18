@@ -1,0 +1,16 @@
+name: Docker Build Check
+
+# Ne zaman çalışsın?
+on:
+  push:
+    branches: [ "main" ]  # main dalına kod gönderildiğinde
+
+jobs:
+  build:
+    runs-on: ubuntu-latest  # GitHub'ın bize vereceği bedava sunucu
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3  # Kodlarımızı o sunucuya indir
+      
+      - name: Build the Docker image
+        run: docker build . --file Dockerfile --tag ping-monitor:latest # Docker'ı test et
